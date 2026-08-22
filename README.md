@@ -7,9 +7,9 @@ núcleo de dominio compartido, aplicando principios SOLID y DRY.
 ## Estructura del repositorio
 
 Actividad-Semana-8-Nuevas-Tecnologias-de-Desarrollo/
-├── core-domain/ # Núcleo de dominio compartido (lógica de negocio)
-├── version-basica/ # Versión cliente puro (HTML/CSS/JS + Bootstrap)
-└── version-avanzada/ # Versión con API Node/Express, frontend y pruebas
+core-domain/ # Núcleo de dominio compartido (lógica de negocio)
+version-basica/ # Versión cliente puro (HTML/CSS/JS + Bootstrap)
+version-avanzada/ # Versión con API Node/Express, frontend y pruebas
 
 
 ## Arquitectura
@@ -29,7 +29,7 @@ lógica de validación de stock ni de cálculo de ventas (principio DRY).
 
 ## Tecnologías
 
-- HTML5, CSS3
+- HTML5
 - JavaScript ES6 (módulos nativos, sin build step en la versión básica)
 - Node.js + Express (API REST en la versión avanzada)
 - Jest (pruebas unitarias del núcleo de dominio)
