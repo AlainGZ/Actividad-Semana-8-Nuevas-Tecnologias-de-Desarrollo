@@ -9,7 +9,7 @@ núcleo de dominio compartido, aplicando principios SOLID y DRY.
 Actividad-Semana-8-Nuevas-Tecnologias-de-Desarrollo/
 
 - core-domain/  Núcleo de dominio compartido (lógica de negocio)
-- version-basica/  Versión cliente puro (HTML/CSS/JS + Bootstrap)
+- version-basica/  Versión cliente puro (HTML)
 - version-avanzada/  Versión con API Node/Express, frontend y pruebas
 
 
