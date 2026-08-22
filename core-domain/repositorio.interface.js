@@ -18,11 +18,7 @@ export const CONTRATOS = Object.freeze({
     RepositorioVenta: ['guardar', 'listarPorRango'],
   });
   
-  /**
-   * Verifica en tiempo de ejecución que un objeto cumple un contrato.
-   * Se usa en los servicios para fallar rápido si se inyecta una
-   * implementación incompleta (defensa adicional del principio D).
-   */
+ 
   export function cumpleContrato(objeto, nombreContrato) {
     const metodosRequeridos = CONTRATOS[nombreContrato];
     const faltantes = metodosRequeridos.filter(
