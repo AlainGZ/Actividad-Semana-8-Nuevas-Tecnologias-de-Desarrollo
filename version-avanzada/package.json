@@ -1,0 +1,16 @@
+{
+    "name": "miscelanea-version-avanzada",
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+      "start": "node server.js",
+      "test": "node --experimental-vm-modules node_modules/.bin/jest"
+    },
+    "dependencies": {
+      "express": "^4.19.2",
+      "cors": "^2.8.5"
+    },
+    "devDependencies": {
+      "jest": "^29.7.0"
+    }
+  }
